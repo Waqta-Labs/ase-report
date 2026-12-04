@@ -2175,6 +2175,31 @@ En la primera parte del Sprint quedaron publicadas las pantallas del Centro de M
 
 En la segunda parte, las pantallas que los entrevistados no entendieron explican ahora en palabras lo que antes mostraban como estados internos o códigos. Esas pantallas se muestran al final de la sección, en "Correcciones de la validación".
 
+El video se grabó el 3 de diciembre de 2026 sobre los productos desplegados, con cuentas de prueba de la emergencia "Huaico Chosica 2026". Recorre las pantallas de la Web App y sigue un caso de punta a punta:
+
+1. Un ciudadano envía un SOS desde la aplicación móvil 0.2.0 en Sector Alto Perú.
+2. La autoridad aprueba el plan de esa zona en la Web App y la IA asigna la Brigada Huaycán.
+3. El ciudadano ve la brigada en camino.
+4. El brigadista registra la entrega con el código del paquete, la firma y la foto.
+5. La entrega queda anclada en Sepolia y se comprueba en la ficha de trazabilidad y en la verificación pública.
+
+Dos correcciones solo aparecen cuando ninguna brigada está libre: el plan aprobado sin brigada y el SOS "Aceptado por el centro de mando". Como en producción había brigadas libres, el video las muestra con las capturas de datos de prueba de esta sección. En el emulador Android no hay cámara, así que el código del QR del paquete se ingresó a mano.
+
+<table>
+  <thead>
+    <tr>
+      <th>Video</th>
+      <th>Enlace</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Execution Evidence del Sprint 2</strong></td>
+      <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312629_upc_edu_pe/IQBL9zXgX_o3QqsTauB7kZnmAZfIMTyusIabWk0yn_1WB3Q?e=6eSTLz">Ver en Microsoft Stream</a></td>
+    </tr>
+  </tbody>
+</table>
+
 ### Inicio de sesión
 
 La pantalla de acceso pide el correo institucional y la contraseña, avisa que la cuenta se bloquea tras cinco intentos fallidos y permite cambiar el idioma entre español e inglés (US-21).
