@@ -39,10 +39,32 @@ Los productos sí dejan lista la medición. El backend guarda cuándo llega cada
 
 1. **Medir las hipótesis.** El siguiente paso es una emergencia simulada con varias zonas y autoridades reales, comparada con el proceso actual en papel y WhatsApp. Se debe medir el tiempo desde que llegan los reportes hasta que se aprueba el plan, y contar las zonas atendidas dos veces o no atendidas. Con esos resultados se confirma o se corrige la propuesta de valor antes de ofrecer AuxIA a una municipalidad.
 2. **Validar de nuevo las pantallas corregidas.** Las correcciones del Sprint 2 salen de la evaluación heurística, pero ningún entrevistado las ha usado todavía. Conviene repetir las sesiones con los mismos segmentos y comprobar que el SOS aceptado, el plan sin brigada y la confirmación de la entrega se entienden sin explicación.
-3. **Resolver los problemas pendientes de la evaluación heurística.** En la aplicación móvil quedan los problemas #2 (escala del score), #3 (canales Mesh y Satélite en rojo), #4 (una sola categoría de ayuda), #5 (avisos sin vibración ni notificación), #9 (registro sin verificación) y #10 (sin campo libre). En la Web App quedan el #3 (recomendación de qué hacer en una zona), el #4 (inventario de solo lectura sin explicación) y el #6 (guía para el primer uso). Los dos más urgentes son el #5 y el #9:
+3. **Resolver los problemas pendientes de la evaluación heurística.** Después de TF1 se corrigieron, en `develop` y `main`, los problemas #2 (escala del score) y #3 (canales Mesh y Satélite en rojo) de la aplicación móvil y los #3 (recomendación de qué hacer en una zona) y #4 (inventario de solo lectura sin explicación) de la Web App. En la aplicación móvil quedan los problemas #4 (una sola categoría de ayuda), #5 (avisos sin vibración ni notificación), #9 (registro sin verificación) y #10 (sin campo libre). En la Web App queda el #6 (guía para el primer uso). Los dos más urgentes son el #5 y el #9:
    - Sin notificaciones, el ciudadano no se entera del avance de su pedido si no tiene la aplicación abierta.
    - Un registro sin verificación permite alertas falsas, que le quitarían prioridad a los pedidos reales.
 4. **Preparar los productos para un piloto.** Antes de un uso real faltan tres cambios:
    - **Firma de la aplicación móvil.** Se debe firmar con una clave de publicación propia. La versión 0.2.0 obligó a desinstalar la 0.1.0 porque las dos usan claves de depuración distintas.
    - **Base de datos.** La base de datos de Neon no debe suspenderse en los periodos sin uso. Hoy se suspende, y la primera petición después de una pausa tarda unos segundos.
    - **Red Blockchain.** Hay que evaluar el paso de Sepolia, que es una red de prueba, a una red donde el registro tenga validez para auditorías.
+
+## Video About-The-Team
+
+El video About-The-Team reúne el testimonio ante cámara de los cuatro integrantes de Waqta Labs. Abre con una portada de AuxIA ("Auxilio Inteligente: priorizar zonas afectadas, distribuir ayuda y probar que llegó") con el nombre del curso, el de la startup y el de los integrantes. Después, cada integrante tiene su propio bloque, con su nombre en pantalla, en el que habla de su participación en el proyecto. Cada bloque dura entre 1 y 2 minutos.
+
+**Pauta de secuencias**
+
+| Inicio | Secuencia |
+|---|---|
+| 00:00:00 | Portada de AuxIA y presentación del equipo |
+| 00:00:05 | Testimonio de Castillo Garay, Ainhoa |
+| 00:01:49 | Testimonio de Barturen Panez, Iker |
+| 00:03:01 | Testimonio de Nakamurakare Teruya, Alex |
+| 00:04:04 | Testimonio de Trillo Hernandez, Anghel |
+
+<p align="center">
+  <img src="../assets/about-the-team/about-the-team.jpg" alt="Cuadro del video About-The-Team con los testimonios de Ainhoa Castillo, Iker Barturen, Alex Nakamurakare y Anghel Trillo" width="800">
+</p>
+
+**Enlace del video en Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201f855_upc_edu_pe/IQAXhlFnQYSRTop5tfHGeThvAQuHlkHLsUX34tNsNdRg0E8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TLyywM
+
+**Duración:** 5:08

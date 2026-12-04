@@ -2797,6 +2797,8 @@ Las tareas 6 a 8 no forman parte del diseño de la sección 7.3.1, que asigna al
 
 **Recomendación:** Acompañar el número con su escala y su significado, por ejemplo "Urgencia de tu zona: 48/100 (media)", o reemplazarlo por un nivel (alta, media o baja) con una explicación breve al tocarlo. Redactar cada estado como lo que le pasa al pedido, por ejemplo "Tu pedido llegó · falta asignarle prioridad" y "Tu zona tiene prioridad media".
 
+**Estado tras TF1:** corregido en la aplicación móvil. "Mis reportes" muestra ahora el nivel y la escala, por ejemplo "Prioridad alta · 80 de 100", con los umbrales del servicio de IA (75, 50 y 25). Está en `develop` y `main` de `auxia-mobile` (Pull Request #31).
+
 **Problema #3: Los canales Mesh y Satélite aparecen en rojo y hacen dudar de que el pedido vaya a salir**
 
 **Severidad:** 2
@@ -2809,6 +2811,8 @@ Las tareas 6 a 8 no forman parte del diseño de la sección 7.3.1, que asigna al
 </p>
 
 **Recomendación:** Mostrar primero una línea de resumen, como "Tu pedido saldrá por Wi-Fi", y presentar los canales no disponibles en gris y con una frase que explique para qué sirven, en lugar del rojo que se lee como error.
+
+**Estado tras TF1:** corregido en la aplicación móvil. Los canales apagados a propósito se muestran en gris con frases como "Mesh · apagado" y "Satélite · este teléfono no lo permite", el rojo queda solo para cuando no hay ningún canal, y una línea de resumen dice por dónde salen los reportes ("Tus reportes se envían por Wi-Fi"). Está en `develop` y `main` de `auxia-mobile` (Pull Request #31).
 
 **Problema #4: Solo se puede elegir una categoría de ayuda**
 
@@ -2982,6 +2986,8 @@ Las tareas 6 a 8 no forman parte del diseño de la sección 7.3.1, que asigna al
 
 **Recomendación:** Encabezar el detalle de la zona con una frase de recomendación en texto grande, por ejemplo "Prioridad alta: faltan agua y alimentos para 2160 personas", seguida de la acción principal ("Generar plan"), y dejar los factores del score debajo como justificación.
 
+**Estado tras TF1:** corregido en la Web App. El detalle de la zona tiene el recuadro "Qué hacer ahora", que según la urgencia y el acceso reportado recomienda atenderla primero, después o vigilarla. Está en `develop` y `main` de `auxia-web` (Pull Request #7).
+
 **Problema #4: El inventario no indica que la autoridad lo ve en modo de solo lectura**
 
 **Severidad:** 2
@@ -2994,6 +3000,8 @@ Las tareas 6 a 8 no forman parte del diseño de la sección 7.3.1, que asigna al
 </p>
 
 **Recomendación:** Mostrar un aviso "Solo lectura: el stock lo actualiza el administrador de tu organización" y, junto a cada alerta de stock bajo, una acción "Solicitar reposición" que notifique al administrador.
+
+**Estado tras TF1:** corregido en la Web App. Inventario avisa que la autoridad lo consulta en modo de solo lectura. Está en `develop` y `main` de `auxia-web` (Pull Request #7).
 
 **Problema #5: La Web App no muestra el estado de las vías de acceso**
 
