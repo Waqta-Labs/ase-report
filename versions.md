@@ -108,6 +108,7 @@
 | 1.0.0 | 03/12/2026 | Iker Barturen | Versión final del informe para la entrega TF1, publicada desde la rama `release/1.0.0` e integrada en `main` y `develop`. |
 | 1.0.1 | 04/12/2026 | Tomio Nakamurakare | Incorporación de la sección Video About-The-Team en Conclusiones (pauta de secuencias, cuadro y enlace de Microsoft Stream), actualización del estado de los problemas heurísticos corregidos tras TF1 y del flujo de SOS sin señal con el estado "Enviado por Mesh". |
 | 1.0.2 | 04/12/2026 | Iker Barturen | Incorporación del Anexo C. Videos, con el enlace de cada video del proyecto y la sección del informe donde se describe. |
+| 1.0.3 | 04/12/2026 | Iker Barturen | Corrección de los enlaces del Backend API y del AI Service en la sección 7.1.4 y en el Anexo B, que ahora llevan a su documentación en Swagger UI. |
 
 ## Project Report Collaboration Insights
 

@@ -144,8 +144,8 @@ Cada producto se publica en la plataforma que corresponde a su tecnología. El B
 
 | Producto | Plataforma | URL |
 |---|---|---|
-| Backend API | Azure App Service | https://auxia-backend.azurewebsites.net/api/v1 (Swagger UI en `/swagger-ui.html`) |
-| AI Service | Azure App Service | https://auxia-ai-service.azurewebsites.net (Swagger UI en `/docs`) |
+| Backend API | Azure App Service | Swagger UI en https://auxia-backend.azurewebsites.net/swagger-ui.html (la API responde en `/api/v1`) |
+| AI Service | Azure App Service | Swagger UI en https://auxia-ai-service.azurewebsites.net/docs |
 | Base de datos | Neon (PostgreSQL 18) | Acceso privado desde el Backend API |
 | Evidencias de entrega | Azure Blob Storage | Contenedor privado `evidences` |
 | Smart contract `DeliveryRegistry` | Ethereum Sepolia | https://sepolia.etherscan.io/address/0xe678347E182cbf00031401C97284AaB1C6b8148c |
