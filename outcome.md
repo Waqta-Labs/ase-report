@@ -92,7 +92,8 @@ En TF1 la exposición final cierra el ciclo de vida del proyecto. Cada integrant
 - Reescribió los mensajes de la Web App y de la aplicación móvil que los entrevistados no entendieron, para que ciudadanos, brigadistas y autoridades lean el resultado y no el mecanismo: "Aceptado por el centro de mando" con la hora, "Entrega registrada · misión completada", el motivo de un plan aprobado sin brigada y el resultado de la verificación de una entrega en palabras.<br>
 - Documentó esas correcciones en el Backend API, la Web App y la aplicación móvil con commits en Conventional Commits y 15 pull requests que explican qué cambia y por qué.<br>
 - Redactó la segunda parte del Sprint 2 en la sección 7.2.2: la ampliación del Sprint Backlog, los tasks T-29 a T-40, las evidencias de desarrollo, pruebas, documentación de servicios y despliegue, y las capturas de ejecución, de Swagger, de Azure y de los analíticos de GitHub.<br>
-- Redactó la versión final de Conclusiones y recomendaciones, actualizó la Bibliografía y los Anexos, y registró la entrega TF1 en el Student Outcome y en Project Report Collaboration Insights.
+- Redactó la versión final de Conclusiones y recomendaciones, actualizó la Bibliografía y los Anexos, y registró la entrega TF1 en el Student Outcome y en Project Report Collaboration Insights.<br>
+- Grabó y editó el video de ejecución del Sprint 2 sobre los productos desplegados, con textos que explican cada pantalla y qué problema de la evaluación heurística resuelve cada corrección (sección 7.2.2.5).
 <br><br>
 <strong>Castillo Garay, Ainhoa Lucia</strong><br>
 <em>TB1</em><br>
@@ -122,7 +123,8 @@ En TF1 la exposición final cierra el ciclo de vida del proyecto. Cada integrant
 - Agregó al Capítulo III las User Stories US-36 a US-39 para las tareas de validación que no tenían historia, y las incorporó al Product Backlog, a los Sprint Backlogs y al tablero de Trello.<br>
 <em>TF1</em><br>
 - Corrigió en el Backend API el rechazo de las entregas registradas desde teléfonos con el reloj adelantado. El commit y el pull request 31 explican el error y el margen de 30 segundos que se acepta.<br>
-- Revisó las secciones del Sprint 2 y las Conclusiones del informe antes de su integración, comprobando que coincidieran con los productos desplegados y con los resultados de la validación que él registró.
+- Revisó las secciones del Sprint 2 y las Conclusiones del informe antes de su integración, comprobando que coincidieran con los productos desplegados y con los resultados de la validación que él registró.<br>
+- Coordinó, como Team Leader, la asignación de responsabilidades de TF1 y elaboró el Individual Member Performance Report de la entrega, con las actividades del Sprint 2 y del informe de cada integrante.
 <br><br>
 <strong>Trillo Hernandez, Anghel Melanie</strong><br>
 <em>TB1</em><br>
