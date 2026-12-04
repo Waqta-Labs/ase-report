@@ -80,8 +80,8 @@ Los repositorios están en la organización de GitHub https://github.com/Waqta-L
 |---|---|---|
 | Landing Page | https://github.com/Waqta-Labs/site | https://site-two-mu-26.vercel.app |
 | Web App (Centro de Mando y Consulta pública) | https://github.com/Waqta-Labs/auxia-web | https://auxia-web.netlify.app |
-| Backend API 0.2.0 | https://github.com/Waqta-Labs/auxia-backend | https://auxia-backend.azurewebsites.net (documentación en `/swagger-ui.html`) |
-| AI Service | https://github.com/Waqta-Labs/auxia-ai-service | https://auxia-ai-service.azurewebsites.net (documentación en `/docs`) |
+| Backend API 0.2.0 | https://github.com/Waqta-Labs/auxia-backend | https://auxia-backend.azurewebsites.net/swagger-ui.html (documentación; la API responde en `/api/v1`) |
+| AI Service | https://github.com/Waqta-Labs/auxia-ai-service | https://auxia-ai-service.azurewebsites.net/docs (documentación) |
 | Smart contract `DeliveryRegistry` | https://github.com/Waqta-Labs/auxia-smart-contracts | https://sepolia.etherscan.io/address/0xe678347E182cbf00031401C97284AaB1C6b8148c |
 | Aplicación móvil 0.2.0 | https://github.com/Waqta-Labs/auxia-mobile | APK en https://github.com/Waqta-Labs/auxia-mobile/releases/latest/download/auxia.apk |
 | Project Report | https://github.com/Waqta-Labs/ase-report | — |
