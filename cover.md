@@ -28,4 +28,4 @@
 </tbody>
 </table>
 
-<h4 align="center"><strong>Noviembre 2026</strong></h4>
+<h4 align="center"><strong>Diciembre 2026</strong></h4>
