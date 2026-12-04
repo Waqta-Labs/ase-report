@@ -103,6 +103,7 @@
 | 0.3.8 | 25/11/2026 | Iker Barturen | Incorporación de la entrega TF1 a Project Report Collaboration Insights, con las ramas y Pull Requests de la entrega y los analíticos de GitHub del repositorio del informe. |
 | 0.3.9 | 25/11/2026 | Iker Barturen | Corrección de dos erratas en la sección 1.2.2.1 Lean UX Problem Statements: una frase repetida en la visión de AuxIA y la palabra "verificar". |
 | 0.3.10 | 25/11/2026 | Iker Barturen | Student Outcome de TF1 para los cuatro integrantes: acciones de comunicación oral en la exposición final y de comunicación escrita, y la conclusión grupal de la fila oral. |
+| 0.3.11 | 03/12/2026 | Iker Barturen | Incorporación a la sección 7.2.2.5 del video de ejecución del Sprint 2, grabado sobre los productos desplegados, con su enlace de Microsoft Stream y el recorrido que muestra. |
 
 ## Project Report Collaboration Insights
 
