@@ -173,3 +173,4 @@
   - [Bibliografía](chapters/bibliografía.md#bibliografía)
   - [Anexo A. Herramientas y tableros de diseño](chapters/bibliografía.md#anexo-a-herramientas-y-tableros-de-diseño)
   - [Anexo B. Repositorios y productos desplegados](chapters/bibliografía.md#anexo-b-repositorios-y-productos-desplegados)
+  - [Anexo C. Videos](chapters/bibliografía.md#anexo-c-videos)

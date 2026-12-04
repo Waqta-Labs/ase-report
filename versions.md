@@ -107,6 +107,7 @@
 | 0.3.12 | 03/12/2026 | Iker Barturen | Cierre del Student Outcome de TF1, alineado con el Individual Member Performance Report: el video de ejecución del Sprint 2 en la comunicación escrita de Iker Barturen y la coordinación de Tomio Nakamurakare como Team Leader. |
 | 1.0.0 | 03/12/2026 | Iker Barturen | Versión final del informe para la entrega TF1, publicada desde la rama `release/1.0.0` e integrada en `main` y `develop`. |
 | 1.0.1 | 04/12/2026 | Tomio Nakamurakare | Incorporación de la sección Video About-The-Team en Conclusiones (pauta de secuencias, cuadro y enlace de Microsoft Stream), actualización del estado de los problemas heurísticos corregidos tras TF1 y del flujo de SOS sin señal con el estado "Enviado por Mesh". |
+| 1.0.2 | 04/12/2026 | Iker Barturen | Incorporación del Anexo C. Videos, con el enlace de cada video del proyecto y la sección del informe donde se describe. |
 
 ## Project Report Collaboration Insights
 

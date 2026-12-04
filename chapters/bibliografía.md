@@ -86,4 +86,17 @@ Los repositorios están en la organización de GitHub https://github.com/Waqta-L
 | Aplicación móvil 0.2.0 | https://github.com/Waqta-Labs/auxia-mobile | APK en https://github.com/Waqta-Labs/auxia-mobile/releases/latest/download/auxia.apk |
 | Project Report | https://github.com/Waqta-Labs/ase-report | — |
 
+## Anexo C. Videos
+
+La tabla reúne los videos del proyecto que se citan en el informe, con la sección donde se describen y su enlace.
+
+| Video | Sección | Enlace |
+|---|---|---|
+| Entrevistas de needfinding | 2.2.2 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201f855_upc_edu_pe/IQARDEALqDHiSYmbjFzh--chAWKDv51UeyXKkLqtntGrSic?e=MnrrhX) |
+| Execution Evidence del Sprint 1 | 7.2.1.5 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201f855_upc_edu_pe/IQC1lkfTlO_PRI6Dqa-smTnfAcWyHKDSbynP1k1WZHtWKS4?e=EoySV5) |
+| Execution Evidence del Sprint 2 | 7.2.2.5 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312629_upc_edu_pe/IQBL9zXgX_o3QqsTauB7kZnmAZfIMTyusIabWk0yn_1WB3Q?e=6eSTLz) |
+| Entrevistas de validación | 7.3.2 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201f855_upc_edu_pe/IQAoKkyk_-WeTaetazTonhbHASLTviNeIdVVztbeVzJ2GdQ?e=HcZt7j) |
+| About-the-Product | 7.4 | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201f855_upc_edu_pe/IQBn2XhuCImYQaDa_8YPkK3iAVffwqNi8pqGP2PhVo5zId4?e=DkmrnG) · [YouTube](https://youtu.be/ThIsMh_-MmI) |
+| About-the-Team | Conclusiones | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201f855_upc_edu_pe/IQAXhlFnQYSRTop5tfHGeThvAQuHlkHLsUX34tNsNdRg0E8?e=TLyywM) |
+
 ---
